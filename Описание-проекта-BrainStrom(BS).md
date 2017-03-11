@@ -38,5 +38,5 @@
    * Реализовать генератор заданий по некоторому набору характеристик.
 
 **Разработать архитектуру приложения (диаграмма компонентов + описание):**
-
+![Тут должна быть диаграмма](https://raw.githubusercontent.com/AncientFlame75/Topological_Sorting/04965dfe8f32306f55c7f6eaf7a64cd5d8772eae/Untitled%20Diagram.jpg)
 
